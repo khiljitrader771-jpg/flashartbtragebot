@@ -1,0 +1,6 @@
+{
+  "name": "AegisFlash",
+  "description": "Zero-loss atomic flash loan arbitrage bot, AMM route simulator, and Solidity smart contract workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
